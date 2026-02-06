@@ -1,0 +1,16 @@
+{
+  "name": "ruzy-plus-backend",
+  "version": "1.0.0",
+  "description": "RUZY PLUS Trading Bot Backend",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5"
+  }
+}
